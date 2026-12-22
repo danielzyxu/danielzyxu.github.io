@@ -1,2 +1,2 @@
 # zhengyxu.github.io
-Academic research and publications of Zhengyang Xu
+PhD Dissertation of Zhengyang Xu, University of Michigan, 2020.
