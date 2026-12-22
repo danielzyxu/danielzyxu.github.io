@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://danielzyxu.github.io/sitemap.xml
