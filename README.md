@@ -1,2 +1,2 @@
-# danielzyxu.github.io
+# zhengyxu.github.io
 Academic research and publications of Zhengyang Xu
